@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Diego Vásquez
 
-<!--
-**DVasquez04/DVasquez04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy **estudiante de Ingeniería en Sistemas Computacionales**, apasionado por la tecnología, el aprendizaje constante y la creación de soluciones a través del código.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
+- 💻 Me gusta **aprender, experimentar y codificar** nuevas ideas.  
+- 📚 Siempre estoy buscando mejorar mis habilidades y explorar nuevas tecnologías.  
+- 🤝 Disfruto trabajar en proyectos que representen un reto y aporten valor real.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías que he usado
+- **Lenguajes:** Python, Java, C++, JavaScript, SQL  
+- **Herramientas:** Git, GitHub, VS Code, Android Studio  
+- **Intereses:** Desarrollo web, apps móviles, bases de datos, algoritmos y diseño de software.
+
+## 📫 Conecta conmigo
+Si quieres ponerte en contacto, ¡siempre estoy abierto a colaborar y aprender!
+- Correo: diegomvasquez04@gmail.com
+
+---
+<!-- github stats from: https://github.com/anuraghazra/github-readme-stats/blob/master/readme.md -->
+[![DVasquez04's GitHub stats](https://github-readme-stats.vercel.app/api?username=DVasquez04)](https://github.com/anuraghazra/github-readme-stats)
+
+✨ *Gracias por visitar mi perfil. ¡Bienvenido a mi mundo!*  
+
